@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger House</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo"><i class="fas fa-hamburger"></i> Burger <span>House</span></h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#Special">Special</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#event">Event</a></li>
+                <li><a href="#contactus">Contact Us</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <button class="cart-btn" id="cartBtn" aria-label="View shopping cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span id="cartCount">0</span>
+                </button>
+
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h4>Welcome to Burger House</h4>
+            <h1>Enjoy Our <span>Delicious Burger</span></h1>
+            <p>Fresh ingredients, flame-grilled patties, and signature sauces.
+                Enjoy the best handcrafted burgers in town.</p>
+            <a href="#menu" class="btn">Order Now</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/burger.png" alt="Delicious Burger">
+        </div>
+    </section>
+
+    <!-- Special -->
+    <section class="Special" id="Special">
+        <div class="left">
+            <h2 class="overlay">Taste the Juicy Perfection!</h2>
+            <video class="video" autoplay muted loop playsinline>
+                <source src="video/Video1.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <div class="right">
+            <div>
+                <h2 class="overlay">Freshly Made, Always Delicious!</h2>
+                <video class="video" autoplay muted loop playsinline>
+                    <source src="video/Video2.mp4" type="video/mp4">
+                </video>
+            </div>
+
+            <div>
+                <h2 class="overlay">One Bite, Endless Happiness!</h2>
+                <video class="video" autoplay muted loop playsinline>
+                    <source src="video/Video3.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu" id="menu">
+        <div class="menu-heading">
+            <h4>Our Menu</h4>
+            <h1>Our Delicious Burgers</h1>
+            <p>Freshly prepared burgers made with love.</p>
+        </div>
+
+        <div class="menu1">
+
+            <div class="menu-card">
+                <img src="images/burger.png" alt="Classic Burger">
+                <h2>cheese patty Burger</h2>
+                <p>Fresh beef patty with cheese and special sauce.</p>
+                <h3>$8.99</h3>
+                <button class="add-cart" data-name="Classic Burger" data-price="8.99">Add to Cart</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/burger.png" alt="Cheese Burger">
+                <h2>Beef Burger</h2>
+                <p>Juicy beef with melted cheese and fresh vegetables.</p>
+                <h3>$9.99</h3>
+                <button class="add-cart" data-name="Cheese Burger" data-price="9.99">Add to Cart</button>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/burger.png" alt="Double Burger">
+                <h2>sauce patty Burger</h2>
+                <p>Double beef patty with our signature sauce.</p>
+                <h3>$12.99</h3>
+                <button class="add-cart" data-name="Double Burger" data-price="12.99">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Event -->
+    <section class="event" id="event">
+        <div class="event-content">
+            <h4>Special Offers</h4>
+            <h1>Enjoy Our Burger Deals!</h1>
+            <p>Get delicious burgers, fresh ingredients and amazing flavors.
+                Bring your friends and enjoy every bite.</p>
+            <a href="#menu" class="btn">Explore Menu</a>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contactus">
+        <div class="contact-heading">
+            <h4>Contact Us</h4>
+            <h1>Get In Touch</h1>
+            <p>Have a question? We'd love to hear from you.</p>
+        </div>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2 class="logo"><i class="fas fa-hamburger"></i> Burger <span>House</span></h2>
+        <p>Fresh burgers. Fresh happiness.</p>
+
+        <div class="social-links">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+        </div>
+
+        <p class="copyright">© 2026 Burger House. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal" aria-hidden="true">
+        <div class="cart-content">
+            <button class="close-cart" id="closeCart" aria-label="Close cart">&times;</button>
+            <h2>Your Shopping Cart</h2>
+            <div id="cartItems"></div>
+            <h3 id="cartTotal">Total: $0.00</h3>
+            <button class="btn checkout-btn" id="checkoutBtn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
